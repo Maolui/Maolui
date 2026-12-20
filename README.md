@@ -18,7 +18,7 @@ Construo produtos completos, do banco de dados à interface, priorizando código
 ### Projeto em destaque
 
 **PLAGUEHUB** (código privado)
-Plataforma de lobbies e partidas 5v5 com contas, moderação por cargos, loja, VIP/PLUS e painel da equipe.
+Plataforma de lobbies e partidas 5v5 profissionais de Rainbow Six.
 
 - Autorização sempre validada no servidor, com logs imutáveis de auditoria
 - Login com OAuth 2.0 e PKCE, senhas com scrypt, proteção contra força bruta
