@@ -37,12 +37,6 @@ Plataforma de lobbies e partidas 5v5 com contas, moderação por cargos, loja, V
   <img src="https://cdn.simpleicons.org/github/e5101f" width="34" height="34" alt="GitHub" title="GitHub">
 </p>
 
-### Estatísticas
-
-<p>
-  <img height="150" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=Maolui&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=e5101f&icon_color=e5101f&text_color=c9c9c9&hide_title=false&count_private=true">
-</p>
-
 ---
 
 <sub>Contato: <a href="https://plaguehub.com.br">plaguehub.com.br</a></sub>
