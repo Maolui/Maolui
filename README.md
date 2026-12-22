@@ -2,7 +2,7 @@
 
 <p align="center">
   Desenvolvedor full stack focado em plataformas web de tempo real.<br>
-  Criador do <a href="https://aesu.club"><b>PLAGUEHUB</b></a>, plataforma de partidas competitivas de Rainbow Six Siege.
+  Criador do <a href="https://aesu.club"><b>AESU</b></a>, plataforma de partidas competitivas de Rainbow Six Siege.
 </p>
 
 <p align="center">
