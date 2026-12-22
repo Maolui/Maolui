@@ -2,11 +2,11 @@
 
 <p align="center">
   Desenvolvedor full stack focado em plataformas web de tempo real.<br>
-  Criador do <a href="https://plaguehub.com.br"><b>PLAGUEHUB</b></a>, plataforma de partidas competitivas de Rainbow Six Siege.
+  Criador do <a href="https://aesu.club"><b>PLAGUEHUB</b></a>, plataforma de partidas competitivas de Rainbow Six Siege.
 </p>
 
 <p align="center">
-  <a href="https://plaguehub.com.br">plaguehub.com.br</a> &nbsp;·&nbsp; Brasil
+  <a href="https://aesu.club">aesu.club</a> &nbsp;·&nbsp; Brasil
 </p>
 
 ---
@@ -17,7 +17,7 @@ Construo produtos completos, do banco de dados à interface, priorizando código
 
 ### Projeto em destaque
 
-**PLAGUEHUB** (código privado)
+**AESU** (código privado)
 Plataforma de lobbies e partidas 5v5 profissionais de Rainbow Six.
 
 - Autorização sempre validada no servidor, com logs imutáveis de auditoria
@@ -39,4 +39,4 @@ Plataforma de lobbies e partidas 5v5 profissionais de Rainbow Six.
 
 ---
 
-<sub>Contato: <a href="https://plaguehub.com.br">plaguehub.com.br</a></sub>
+<sub>Contato: <a href="https://aesu.club">aesu.club</a></sub>
